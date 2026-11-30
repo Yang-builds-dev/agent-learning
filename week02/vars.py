@@ -30,6 +30,14 @@ print(big)
 flag = True       # 不是 true
 nothing = None    # ≈ NULL
 
+a = 1
+b = 2
+c = 3
 
+temp = a
 
+a = b
+b = c
+c = temp
+print(a, b, c)
 
